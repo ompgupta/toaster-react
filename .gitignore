@@ -1,0 +1,6 @@
+node_modules
+dist
+my-vite-app
+.DS_Store
+*.zip
+*.war
