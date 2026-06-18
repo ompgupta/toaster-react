@@ -31,8 +31,8 @@ const ToasterProvider = ({ children, position = "top-right", dark = false }) => 
     } else {
       setData((prev) => prev.filter((it) => it.id !== id))
     }
-
   }
+
   const addToast = (text, obj, statusType = "info") => {
     const id = Date.now();
     setArgObj((prev) => ({ ...prev, ...obj }));
